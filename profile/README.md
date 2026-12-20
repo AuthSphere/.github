@@ -100,7 +100,8 @@ AuthSphere is built by developers, for developers. Whether you're fixing a typo 
 
 Open an issue in the relevant project repository:
 
-- Client SDK or Starter: [`AuthSphere/Test/issues`](https://github.com/AuthSphere/Test/issues)
+- Client SDK (`@authspherejs/sdk`): [`AuthSphere/SDK-/issues`](https://github.com/AuthSphere/SDK-/issues)
+- Reference Starter App: [`AuthSphere/Test/issues`](https://github.com/AuthSphere/Test/issues)
 - Organization &amp; General: [`AuthSphere/.github/issues`](https://github.com/AuthSphere/.github/issues)
 
 Include reproduction steps and environment details for rapid triage.
