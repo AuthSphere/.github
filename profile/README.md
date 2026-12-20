@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/AuthSphere"><img src="https://img.shields.io/badge/Open%20Source-100%25-0B1F4B?style=flat-square&logo=github&logoColor=white" alt="Open Source"></a>
   <a href="https://github.com/AuthSphere"><img src="https://img.shields.io/badge/Protocol-OAuth%202.0%20%2B%20PKCE-2B4BFF?style=flat-square" alt="Protocol"></a>
-  <a href="https://www.npmjs.com/package/@authspherejs/sdk"><img src="https://img.shields.io/npm/v/@authspherejs/sdk?style=flat-square&color=00C2FF&label=SDK&logo=npm" alt="NPM SDK"></a>
+  <a href="https://www.npmjs.com/package/@authsphere/sdk"><img src="https://img.shields.io/npm/v/@authsphere/sdk?style=flat-square&color=00C2FF&label=SDK&logo=npm" alt="NPM SDK"></a>
   <a href="https://github.com/AuthSphere/Test"><img src="https://img.shields.io/badge/TypeScript-Ready-0B1F4B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-2B4BFF?style=flat-square" alt="License: MIT"></a>
   <a href="https://github.com/AuthSphere"><img src="https://img.shields.io/badge/Status-Active%20Development-00C2FF?style=flat-square" alt="Status"></a>
@@ -57,7 +57,7 @@ Native handling for federated social providers (Google, GitHub, Discord) alongsi
 
 ### <img src="assets/icons/terminal.svg" width="20" height="20" valign="text-bottom" alt=""> Developer-First Client SDK
 
-The [`@authspherejs/sdk`](https://www.npmjs.com/package/@authspherejs/sdk) client library delivers zero-friction setup, automatic callback resolution, and resilient session persistence across modern frontend frameworks.
+The [`@authsphere/sdk`](https://www.npmjs.com/package/@authsphere/sdk) client library delivers zero-friction setup, automatic callback resolution, and resilient session persistence across modern frontend frameworks.
 
 </td>
 <td width="50%" valign="top">
@@ -100,7 +100,7 @@ AuthSphere is built by developers, for developers. Whether you're fixing a typo 
 
 Open an issue in the relevant project repository:
 
-- Client SDK (`@authspherejs/sdk`): [`AuthSphere/SDK-/issues`](https://github.com/AuthSphere/SDK-/issues)
+- Client SDK (`@authsphere/sdk`): [`AuthSphere/SDK/issues`](https://github.com/AuthSphere/SDK/issues)
 - Reference Starter App: [`AuthSphere/Test/issues`](https://github.com/AuthSphere/Test/issues)
 - Organization &amp; General: [`AuthSphere/.github/issues`](https://github.com/AuthSphere/.github/issues)
 
@@ -153,7 +153,7 @@ Start a discussion or submit a feature proposal in the issue tracker.
 
 <a href="https://github.com/AuthSphere"><strong>GitHub Organization</strong></a>
 &nbsp;&bull;&nbsp;
-<a href="https://www.npmjs.com/package/@authspherejs/sdk"><strong>NPM Package</strong></a>
+<a href="https://www.npmjs.com/package/@authsphere/sdk"><strong>NPM Package</strong></a>
 &nbsp;&bull;&nbsp;
 <a href="https://github.com/AuthSphere/Test"><strong>Reference Project</strong></a>
 &nbsp;&bull;&nbsp;
