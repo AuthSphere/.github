@@ -48,7 +48,7 @@ Engineered according to **IETF RFC 7636** and Best Current Practices (BCP) for s
 
 ### <img src="assets/icons/users.svg" width="20" height="20" valign="text-bottom" alt=""> Universal Identity Handshakes
 
-Native handling for federated social providers (Google, GitHub, Discord) alongside local credential authentication, email challenge cycles, and 6-digit OTP verification.
+Native handling for federated social providers (Google, GitHub, Discord, LinkedIn, GitLab, Twitch, Bitbucket, Microsoft) alongside local credential authentication, email challenge cycles, and 6-digit OTP verification.
 
 </td>
 </tr>
@@ -113,7 +113,7 @@ Include reproduction steps and environment details for rapid triage.
 
 We welcome proposals for:
 
-- New social identity providers (GitLab, Twitter/X, Apple)
+- New social identity providers (Twitter/X, Apple, Slack)
 - Framework adapters (Next.js, Remix, Astro, Vue)
 - Backend verification middleware (Node.js, Express, Go)
 
